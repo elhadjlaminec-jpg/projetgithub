@@ -4,6 +4,13 @@ Un jeu d'aventure textuel dans le navigateur. Un ogre a enlevé la fille du forg
 
 ![Capture d'écran du jeu](docs/capture.png)
 
+## Comment jouer
+
+- Lisez le texte de chaque scène, puis cliquez sur l'un des choix proposés.
+- Certains lieux contiennent des énigmes : la bonne réponse vous donne un objet, une mauvaise peut vous coûter la vie.
+- Les objets récupérés apparaissent dans l'**inventaire** et ouvrent de nouvelles possibilités.
+- En cas de défaite, un bouton permet de recommencer la partie.
+
 ## Technologies
 
 - HTML
